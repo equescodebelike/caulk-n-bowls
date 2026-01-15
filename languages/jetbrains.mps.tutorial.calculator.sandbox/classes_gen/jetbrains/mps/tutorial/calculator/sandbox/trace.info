@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<debug-info version="2">
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123140:jetbrains.mps.baseLanguage.structure.ConstructorDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123155:jetbrains.mps.baseLanguage.structure.ExpressionStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068390468200:jetbrains.mps.baseLanguage.structure.FieldDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123165:jetbrains.mps.baseLanguage.structure.InstanceMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242864:jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/5351203823916750322:jetbrains.mps.baseLanguage.structure.TryUniversalStatement" />
+  <root nodeRef="r:ea165352-3568-4572-a555-ac43958236a8(jetbrains.mps.tutorial.calculator.sandbox)/743850410581492925">
+    <file name="MyCalc.java">
+      <node id="743850410581492925" at="16,48,17,15" concept="1" />
+      <node id="743850410581492925" at="21,48,22,15" concept="1" />
+      <node id="743850410581492925" at="26,49,27,15" concept="1" />
+      <node id="743850410581505061" at="31,0,32,0" concept="2" trace="inputField_a" />
+      <node id="743850410581505062" at="32,0,33,0" concept="2" trace="inputField_b" />
+      <node id="743850410581505063" at="33,0,34,0" concept="2" trace="inputField_c" />
+      <node id="74700681357899714" at="34,0,35,0" concept="2" trace="inputField_d" />
+      <node id="743850410581525130" at="35,0,36,0" concept="2" trace="outputField_a" />
+      <node id="743850410581492925" at="37,19,38,23" concept="1" />
+      <node id="743850410581492925" at="38,23,39,36" concept="1" />
+      <node id="743850410581492925" at="39,36,40,61" concept="1" />
+      <node id="743850410581492925" at="40,61,41,29" concept="1" />
+      <node id="743850410581492925" at="41,29,42,22" concept="1" />
+      <node id="743850410581492925" at="42,22,43,61" concept="1" />
+      <node id="743850410581492925" at="43,61,44,30" concept="1" />
+      <node id="743850410581492925" at="44,30,45,22" concept="1" />
+      <node id="743850410581492925" at="45,22,46,61" concept="1" />
+      <node id="743850410581492925" at="46,61,47,29" concept="1" />
+      <node id="743850410581492925" at="47,29,48,22" concept="1" />
+      <node id="743850410581492925" at="48,22,49,61" concept="1" />
+      <node id="743850410581492925" at="49,61,50,32" concept="1" />
+      <node id="743850410581492925" at="50,32,51,22" concept="1" />
+      <node id="743850410581492925" at="51,22,52,30" concept="1" />
+      <node id="743850410581492925" at="52,30,53,23" concept="1" />
+      <node id="743850410581492925" at="53,23,54,13" concept="1" />
+      <node id="743850410581492925" at="54,13,55,51" concept="1" />
+      <node id="743850410581492925" at="55,51,56,11" concept="1" />
+      <node id="743850410581492925" at="56,11,57,21" concept="1" />
+      <node id="743850410581505061" at="59,24,60,21" concept="4" />
+      <node id="743850410581505062" at="60,21,61,21" concept="4" />
+      <node id="743850410581505063" at="61,21,62,21" concept="4" />
+      <node id="74700681357899714" at="62,21,63,21" concept="4" />
+      <node id="743850410581505061" at="64,9,65,55" concept="1" />
+      <node id="743850410581505062" at="65,55,66,55" concept="1" />
+      <node id="743850410581505063" at="66,55,67,55" concept="1" />
+      <node id="74700681357899714" at="67,55,68,55" concept="1" />
+      <node id="743850410581525130" at="70,5,71,60" concept="1" />
+      <node id="743850410581492925" at="77,25,78,21" concept="1" />
+      <node id="743850410581492925" at="15,0,19,0" concept="3" trace="insertUpdate#(Ljavax/swing/event/DocumentEvent;)V" />
+      <node id="743850410581492925" at="20,0,24,0" concept="3" trace="removeUpdate#(Ljavax/swing/event/DocumentEvent;)V" />
+      <node id="743850410581492925" at="25,0,29,0" concept="3" trace="changedUpdate#(Ljavax/swing/event/DocumentEvent;)V" />
+      <node id="743850410581492925" at="76,0,80,0" concept="3" trace="run#()V" />
+      <node id="743850410581492925" at="74,42,80,7" concept="1" />
+      <node id="743850410581492925" at="63,21,70,5" concept="6" />
+      <node id="743850410581492925" at="74,0,82,0" concept="5" trace="main#([Ljava/lang/String;)V" />
+      <node id="743850410581492925" at="59,0,73,0" concept="3" trace="update#()V" />
+      <node id="743850410581492925" at="14,0,30,0" concept="2" trace="listener" />
+      <node id="743850410581492925" at="37,0,59,0" concept="0" trace="MyCalc#()V" />
+      <scope id="743850410581492925" at="69,39,69,39" />
+      <scope id="743850410581492925" at="16,48,17,15" />
+      <scope id="743850410581492925" at="21,48,22,15" />
+      <scope id="743850410581492925" at="26,49,27,15" />
+      <scope id="743850410581492925" at="69,5,70,5">
+        <var name="e" id="743850410581492925" />
+      </scope>
+      <scope id="743850410581492925" at="77,25,78,21" />
+      <scope id="743850410581492925" at="15,0,19,0">
+        <var name="p1" id="743850410581492925" />
+      </scope>
+      <scope id="743850410581492925" at="20,0,24,0">
+        <var name="p1" id="743850410581492925" />
+      </scope>
+      <scope id="743850410581492925" at="25,0,29,0">
+        <var name="p1" id="743850410581492925" />
+      </scope>
+      <scope id="743850410581492925" at="64,9,68,55" />
+      <scope id="743850410581492925" at="76,0,80,0" />
+      <scope id="743850410581492925" at="74,42,80,7" />
+      <scope id="743850410581492925" at="74,0,82,0">
+        <var name="args" id="743850410581492925" />
+      </scope>
+      <scope id="743850410581492925" at="59,24,71,60">
+        <var name="i_a" id="743850410581505061" />
+        <var name="i_b" id="743850410581505062" />
+        <var name="i_c" id="743850410581505063" />
+        <var name="i_d" id="74700681357899714" />
+      </scope>
+      <scope id="743850410581492925" at="59,0,73,0" />
+      <scope id="743850410581492925" at="37,19,57,21" />
+      <scope id="743850410581492925" at="37,0,59,0" />
+      <unit id="743850410581492925" at="75,35,80,5" name="jetbrains.mps.tutorial.calculator.sandbox.MyCalc$2" />
+      <unit id="743850410581492925" at="14,42,29,3" name="jetbrains.mps.tutorial.calculator.sandbox.MyCalc$1" />
+      <unit id="743850410581492925" at="13,0,83,0" name="jetbrains.mps.tutorial.calculator.sandbox.MyCalc" />
+    </file>
+  </root>
+  <root nodeRef="r:ea165352-3568-4572-a555-ac43958236a8(jetbrains.mps.tutorial.calculator.sandbox)/743850410585161571">
+    <file name="MySalary.java">
+      <node id="743850410585161571" at="16,48,17,15" concept="1" />
+      <node id="743850410585161571" at="21,48,22,15" concept="1" />
+      <node id="743850410585161571" at="26,49,27,15" concept="1" />
+      <node id="743850410585161572" at="31,0,32,0" concept="2" trace="inputField_a_0" />
+      <node id="743850410585161573" at="32,0,33,0" concept="2" trace="inputField_b_0" />
+      <node id="743850410585161576" at="33,0,34,0" concept="2" trace="outputField_a_0" />
+      <node id="743850410585161571" at="35,21,36,25" concept="1" />
+      <node id="743850410585161571" at="36,25,37,36" concept="1" />
+      <node id="743850410585161571" at="37,36,38,63" concept="1" />
+      <node id="743850410585161571" at="38,63,39,34" concept="1" />
+      <node id="743850410585161571" at="39,34,40,24" concept="1" />
+      <node id="743850410585161571" at="40,24,41,63" concept="1" />
+      <node id="743850410585161571" at="41,63,42,33" concept="1" />
+      <node id="743850410585161571" at="42,33,43,24" concept="1" />
+      <node id="743850410585161571" at="43,24,44,30" concept="1" />
+      <node id="743850410585161571" at="44,30,45,25" concept="1" />
+      <node id="743850410585161571" at="45,25,46,13" concept="1" />
+      <node id="743850410585161571" at="46,13,47,51" concept="1" />
+      <node id="743850410585161571" at="47,51,48,11" concept="1" />
+      <node id="743850410585161571" at="48,11,49,21" concept="1" />
+      <node id="743850410585161572" at="51,24,52,23" concept="4" />
+      <node id="743850410585161573" at="52,23,53,23" concept="4" />
+      <node id="743850410585161572" at="54,9,55,59" concept="1" />
+      <node id="743850410585161573" at="55,59,56,59" concept="1" />
+      <node id="743850410585161576" at="58,5,59,59" concept="1" />
+      <node id="743850410585161571" at="65,25,66,23" concept="1" />
+      <node id="743850410585161571" at="15,0,19,0" concept="3" trace="insertUpdate#(Ljavax/swing/event/DocumentEvent;)V" />
+      <node id="743850410585161571" at="20,0,24,0" concept="3" trace="removeUpdate#(Ljavax/swing/event/DocumentEvent;)V" />
+      <node id="743850410585161571" at="25,0,29,0" concept="3" trace="changedUpdate#(Ljavax/swing/event/DocumentEvent;)V" />
+      <node id="743850410585161571" at="64,0,68,0" concept="3" trace="run#()V" />
+      <node id="743850410585161571" at="53,23,58,5" concept="6" />
+      <node id="743850410585161571" at="62,42,68,7" concept="1" />
+      <node id="743850410585161571" at="62,0,70,0" concept="5" trace="main#([Ljava/lang/String;)V" />
+      <node id="743850410585161571" at="51,0,61,0" concept="3" trace="update#()V" />
+      <node id="743850410585161571" at="14,0,30,0" concept="2" trace="listener" />
+      <node id="743850410585161571" at="35,0,51,0" concept="0" trace="MySalary#()V" />
+      <scope id="743850410585161571" at="57,39,57,39" />
+      <scope id="743850410585161571" at="16,48,17,15" />
+      <scope id="743850410585161571" at="21,48,22,15" />
+      <scope id="743850410585161571" at="26,49,27,15" />
+      <scope id="743850410585161571" at="57,5,58,5">
+        <var name="e" id="743850410585161571" />
+      </scope>
+      <scope id="743850410585161571" at="65,25,66,23" />
+      <scope id="743850410585161571" at="54,9,56,59" />
+      <scope id="743850410585161571" at="15,0,19,0">
+        <var name="p1" id="743850410585161571" />
+      </scope>
+      <scope id="743850410585161571" at="20,0,24,0">
+        <var name="p1" id="743850410585161571" />
+      </scope>
+      <scope id="743850410585161571" at="25,0,29,0">
+        <var name="p1" id="743850410585161571" />
+      </scope>
+      <scope id="743850410585161571" at="64,0,68,0" />
+      <scope id="743850410585161571" at="62,42,68,7" />
+      <scope id="743850410585161571" at="51,24,59,59">
+        <var name="i_a_0" id="743850410585161572" />
+        <var name="i_b_0" id="743850410585161573" />
+      </scope>
+      <scope id="743850410585161571" at="62,0,70,0">
+        <var name="args" id="743850410585161571" />
+      </scope>
+      <scope id="743850410585161571" at="51,0,61,0" />
+      <scope id="743850410585161571" at="35,21,49,21" />
+      <scope id="743850410585161571" at="35,0,51,0" />
+      <unit id="743850410585161571" at="63,35,68,5" name="jetbrains.mps.tutorial.calculator.sandbox.MySalary$2" />
+      <unit id="743850410585161571" at="14,42,29,3" name="jetbrains.mps.tutorial.calculator.sandbox.MySalary$1" />
+      <unit id="743850410585161571" at="13,0,71,0" name="jetbrains.mps.tutorial.calculator.sandbox.MySalary" />
+    </file>
+  </root>
+  <root nodeRef="r:ea165352-3568-4572-a555-ac43958236a8(jetbrains.mps.tutorial.calculator.sandbox)/743850410585190292">
+    <file name="MySalary2.java">
+      <node id="743850410585190292" at="16,48,17,15" concept="1" />
+      <node id="743850410585190292" at="21,48,22,15" concept="1" />
+      <node id="743850410585190292" at="26,49,27,15" concept="1" />
+      <node id="4635410305860302305" at="31,0,32,0" concept="2" trace="inputField_a_1" />
+      <node id="4635410305860302327" at="32,0,33,0" concept="2" trace="inputField_b_1" />
+      <node id="4635410305860302559" at="33,0,34,0" concept="2" trace="outputField_a_1" />
+      <node id="743850410585190292" at="35,22,36,26" concept="1" />
+      <node id="743850410585190292" at="36,26,37,36" concept="1" />
+      <node id="743850410585190292" at="37,36,38,63" concept="1" />
+      <node id="743850410585190292" at="38,63,39,34" concept="1" />
+      <node id="743850410585190292" at="39,34,40,24" concept="1" />
+      <node id="743850410585190292" at="40,24,41,63" concept="1" />
+      <node id="743850410585190292" at="41,63,42,33" concept="1" />
+      <node id="743850410585190292" at="42,33,43,24" concept="1" />
+      <node id="743850410585190292" at="43,24,44,30" concept="1" />
+      <node id="743850410585190292" at="44,30,45,25" concept="1" />
+      <node id="743850410585190292" at="45,25,46,13" concept="1" />
+      <node id="743850410585190292" at="46,13,47,51" concept="1" />
+      <node id="743850410585190292" at="47,51,48,11" concept="1" />
+      <node id="743850410585190292" at="48,11,49,21" concept="1" />
+      <node id="4635410305860302305" at="51,24,52,23" concept="4" />
+      <node id="4635410305860302327" at="52,23,53,23" concept="4" />
+      <node id="4635410305860302305" at="54,9,55,59" concept="1" />
+      <node id="4635410305860302327" at="55,59,56,59" concept="1" />
+      <node id="4635410305860302559" at="58,5,59,59" concept="1" />
+      <node id="743850410585190292" at="65,25,66,24" concept="1" />
+      <node id="743850410585190292" at="15,0,19,0" concept="3" trace="insertUpdate#(Ljavax/swing/event/DocumentEvent;)V" />
+      <node id="743850410585190292" at="20,0,24,0" concept="3" trace="removeUpdate#(Ljavax/swing/event/DocumentEvent;)V" />
+      <node id="743850410585190292" at="25,0,29,0" concept="3" trace="changedUpdate#(Ljavax/swing/event/DocumentEvent;)V" />
+      <node id="743850410585190292" at="64,0,68,0" concept="3" trace="run#()V" />
+      <node id="743850410585190292" at="53,23,58,5" concept="6" />
+      <node id="743850410585190292" at="62,42,68,7" concept="1" />
+      <node id="743850410585190292" at="62,0,70,0" concept="5" trace="main#([Ljava/lang/String;)V" />
+      <node id="743850410585190292" at="51,0,61,0" concept="3" trace="update#()V" />
+      <node id="743850410585190292" at="14,0,30,0" concept="2" trace="listener" />
+      <node id="743850410585190292" at="35,0,51,0" concept="0" trace="MySalary2#()V" />
+      <scope id="743850410585190292" at="57,39,57,39" />
+      <scope id="743850410585190292" at="16,48,17,15" />
+      <scope id="743850410585190292" at="21,48,22,15" />
+      <scope id="743850410585190292" at="26,49,27,15" />
+      <scope id="743850410585190292" at="57,5,58,5">
+        <var name="e" id="743850410585190292" />
+      </scope>
+      <scope id="743850410585190292" at="65,25,66,24" />
+      <scope id="743850410585190292" at="54,9,56,59" />
+      <scope id="743850410585190292" at="15,0,19,0">
+        <var name="p1" id="743850410585190292" />
+      </scope>
+      <scope id="743850410585190292" at="20,0,24,0">
+        <var name="p1" id="743850410585190292" />
+      </scope>
+      <scope id="743850410585190292" at="25,0,29,0">
+        <var name="p1" id="743850410585190292" />
+      </scope>
+      <scope id="743850410585190292" at="64,0,68,0" />
+      <scope id="743850410585190292" at="62,42,68,7" />
+      <scope id="743850410585190292" at="51,24,59,59">
+        <var name="i_a_1" id="4635410305860302305" />
+        <var name="i_b_1" id="4635410305860302327" />
+      </scope>
+      <scope id="743850410585190292" at="62,0,70,0">
+        <var name="args" id="743850410585190292" />
+      </scope>
+      <scope id="743850410585190292" at="51,0,61,0" />
+      <scope id="743850410585190292" at="35,22,49,21" />
+      <scope id="743850410585190292" at="35,0,51,0" />
+      <unit id="743850410585190292" at="63,35,68,5" name="jetbrains.mps.tutorial.calculator.sandbox.MySalary2$2" />
+      <unit id="743850410585190292" at="14,42,29,3" name="jetbrains.mps.tutorial.calculator.sandbox.MySalary2$1" />
+      <unit id="743850410585190292" at="13,0,71,0" name="jetbrains.mps.tutorial.calculator.sandbox.MySalary2" />
+    </file>
+  </root>
+</debug-info>
+
